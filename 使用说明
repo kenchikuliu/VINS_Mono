@@ -1,0 +1,21 @@
+step1:
+
+cd /home/slam/VINS_Mono
+source devel/setup.bash
+roslaunch vins_estimator euroc.launch 
+
+
+
+step2:
+
+cd /home/slam/VINS_Mono
+source devel/setup.bash
+roslaunch vins_estimator vins_rviz.launch
+
+
+
+step3:
+
+cd /home/slam/datasets
+rosbag play MH_01_easy.bag
+
